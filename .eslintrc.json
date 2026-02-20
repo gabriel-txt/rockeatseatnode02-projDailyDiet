@@ -1,0 +1,9 @@
+{
+	"extends": [ // Estende a configurações externas
+		"@rocketseat/eslint-config/node"
+	],
+	"rules": {
+		"import/no-named-default": "off",
+		"eslint-disable-next-line": "off"
+	}
+}
